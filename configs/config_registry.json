@@ -1,0 +1,77 @@
+{
+  "berturk_uncased": {
+    "hf": "dbmdz/bert-base-turkish-uncased",
+    "arch": "bert",
+    "lower": true,
+    "n_layers": 12,
+    "top_layers": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "budget": 1327104,
+    "configs": {
+      "full_ft": null,
+      "lora_attn_eq": {
+        "r": 18,
+        "alpha": 36,
+        "target": ".*\\.layer\\.\\d+\\.attention\\.(self\\.(query|key|value)|output\\.dense)"
+      },
+      "lora_ffn_eq": {
+        "r": 14,
+        "alpha": 28,
+        "target": ".*\\.layer\\.\\d+\\.(intermediate\\.dense|output\\.dense)"
+      },
+      "lora_all_r8": {
+        "r": 8,
+        "alpha": 16,
+        "target": ".*\\.layer\\.\\d+\\.(attention\\.(self\\.(query|key|value)|output\\.dense)|(intermediate\\.dense|output\\.dense))"
+      },
+      "lora_top_eq": {
+        "r": 24,
+        "alpha": 48,
+        "target": ".*\\.layer\\.(8|9|10|11)\\.(attention\\.(self\\.(query|key|value)|output\\.dense)|(intermediate\\.dense|output\\.dense))"
+      }
+    }
+  },
+  "tabibert": {
+    "hf": "boun-tabilab/TabiBERT",
+    "arch": "modernbert",
+    "lower": false,
+    "n_layers": 22,
+    "top_layers": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "budget": 1689600,
+    "configs": {
+      "full_ft": null,
+      "lora_attn_eq": {
+        "r": 17,
+        "alpha": 34,
+        "target": ".*\\.layers\\.\\d+\\.attn\\.(Wqkv|Wo)"
+      },
+      "lora_ffn_eq": {
+        "r": 15,
+        "alpha": 30,
+        "target": ".*\\.layers\\.\\d+\\.mlp\\.(Wi|Wo)"
+      },
+      "lora_all_r8": {
+        "r": 8,
+        "alpha": 16,
+        "target": ".*\\.layers\\.\\d+\\.(attn\\.(Wqkv|Wo)|mlp\\.(Wi|Wo))"
+      },
+      "lora_top_eq": {
+        "r": 25,
+        "alpha": 50,
+        "target": ".*\\.layers\\.(15|16|17|18|19|20|21)\\.(attn\\.(Wqkv|Wo)|mlp\\.(Wi|Wo))"
+      }
+    }
+  }
+}

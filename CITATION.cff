@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper below."
+title: "When Does LoRA Pay Off? Data Regime, Gradient Depth, and Placement in Fine-Tuning Turkish Encoders"
+authors:
+  - family-names: "Tülü"
+    given-names: "Çağatay Neftali"
+    affiliation: "Adana Alparslan Türkeş Science and Technology University"
+    orcid: "https://orcid.org/0000-0002-4462-3707"
+    email: "ctulu@atu.edu.tr"
+version: "1.0.0"
+date-released: "2026-11-28"
+license: MIT
+keywords:
+  - LoRA
+  - parameter-efficient fine-tuning
+  - Turkish NLP
+  - BERTurk
+  - TabiBERT

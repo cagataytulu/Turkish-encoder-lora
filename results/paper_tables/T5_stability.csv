@@ -1,0 +1,11 @@
+Model,Configuration,LR,Runs,Collapsed,Rate (%)
+BERTurk,Full FT,1e-05,96,0,0.0
+BERTurk,All-linear LoRA,0.0005,96,1,1.0416666666666667
+BERTurk,Attention LoRA,0.0002,156,0,0.0
+BERTurk,FFN LoRA,0.0002,156,0,0.0
+BERTurk,Top-third LoRA,0.0001,96,0,0.0
+TabiBERT,Full FT,2e-05,48,0,0.0
+TabiBERT,All-linear LoRA,0.001,48,3,6.25
+TabiBERT,Attention LoRA,0.0005,66,2,3.0303030303030303
+TabiBERT,FFN LoRA,0.0005,66,1,1.5151515151515151
+TabiBERT,Top-third LoRA,0.0001,48,0,0.0

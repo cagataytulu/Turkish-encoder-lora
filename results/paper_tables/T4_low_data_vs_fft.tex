@@ -1,0 +1,20 @@
+\begin{table}
+\caption{Mean macro-F1 difference to full FT in the low-data regime (BERTurk: k = 10-100; TabiBERT: k = 10, 35, 75; 3 seeds), pp.}
+\label{tab:T4_low_data_vs_fft}
+\begin{tabular}{llrrrr}
+\toprule
+Model & Task & Attention LoRA & FFN LoRA & All-linear LoRA & Top-third LoRA \\
+\midrule
+BERTurk & TrCoLA & 3.41 & 1.84 & 2.95 & 3.96 \\
+BERTurk & News & 0.28 & 0.80 & 0.69 & -0.23 \\
+BERTurk & TrRTE & 2.01 & 0.21 & 0.21 & 2.67 \\
+BERTurk & TrSST-2 & 1.58 & 2.22 & 0.44 & 2.25 \\
+BERTurk & Mean & 1.82 & 1.27 & 1.07 & 2.16 \\
+TabiBERT & TrCoLA & 2.39 & 1.49 & 2.51 & 5.83 \\
+TabiBERT & News & 3.01 & 3.13 & 4.17 & 1.64 \\
+TabiBERT & TrRTE & -0.29 & -0.25 & -0.30 & 0.06 \\
+TabiBERT & TrSST-2 & -0.95 & 3.38 & 2.58 & 3.04 \\
+TabiBERT & Mean & 1.04 & 1.94 & 2.24 & 2.64 \\
+\bottomrule
+\end{tabular}
+\end{table}

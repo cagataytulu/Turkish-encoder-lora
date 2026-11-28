@@ -1,0 +1,42 @@
+\begin{table}
+\caption{Difference to full FT at full data with and without collapsed runs (pp).}
+\label{tab:T3b_sensitivity}
+\begin{tabular}{lllrrr}
+\toprule
+Model & Task & Configuration & Collapsed & Delta\_all & Delta\_without\_collapsed \\
+\midrule
+BERTurk & News & Attention LoRA & 0 & 0.42 & 0.42 \\
+BERTurk & News & FFN LoRA & 0 & -0.05 & -0.05 \\
+BERTurk & News & All-linear LoRA & 0 & 0.40 & 0.40 \\
+BERTurk & News & Top-third LoRA & 0 & -0.15 & -0.15 \\
+BERTurk & TrSST-2 & Attention LoRA & 0 & 0.04 & 0.04 \\
+BERTurk & TrSST-2 & FFN LoRA & 0 & 0.04 & 0.04 \\
+BERTurk & TrSST-2 & All-linear LoRA & 0 & -0.13 & -0.13 \\
+BERTurk & TrSST-2 & Top-third LoRA & 0 & -1.33 & -1.33 \\
+BERTurk & TrCoLA & Attention LoRA & 0 & 2.46 & 2.46 \\
+BERTurk & TrCoLA & FFN LoRA & 0 & 1.62 & 1.62 \\
+BERTurk & TrCoLA & All-linear LoRA & 0 & 1.15 & 1.15 \\
+BERTurk & TrCoLA & Top-third LoRA & 0 & 0.41 & 0.41 \\
+BERTurk & TrRTE & Attention LoRA & 0 & -0.17 & -0.17 \\
+BERTurk & TrRTE & FFN LoRA & 0 & 0.23 & 0.23 \\
+BERTurk & TrRTE & All-linear LoRA & 1 & -18.07 & 1.31 \\
+BERTurk & TrRTE & Top-third LoRA & 0 & -2.04 & -2.04 \\
+TabiBERT & News & Attention LoRA & 0 & 0.79 & 0.79 \\
+TabiBERT & News & FFN LoRA & 0 & 0.65 & 0.65 \\
+TabiBERT & News & All-linear LoRA & 0 & 1.47 & 1.47 \\
+TabiBERT & News & Top-third LoRA & 0 & -2.24 & -2.24 \\
+TabiBERT & TrSST-2 & Attention LoRA & 0 & -2.19 & -2.19 \\
+TabiBERT & TrSST-2 & FFN LoRA & 0 & 0.89 & 0.89 \\
+TabiBERT & TrSST-2 & All-linear LoRA & 0 & -2.59 & -2.59 \\
+TabiBERT & TrSST-2 & Top-third LoRA & 0 & -3.07 & -3.07 \\
+TabiBERT & TrCoLA & Attention LoRA & 0 & 3.15 & 3.15 \\
+TabiBERT & TrCoLA & FFN LoRA & 0 & 2.81 & 2.81 \\
+TabiBERT & TrCoLA & All-linear LoRA & 1 & -9.48 & 1.87 \\
+TabiBERT & TrCoLA & Top-third LoRA & 0 & -2.47 & -2.47 \\
+TabiBERT & TrRTE & Attention LoRA & 1 & -19.51 & 0.45 \\
+TabiBERT & TrRTE & FFN LoRA & 0 & 0.70 & 0.70 \\
+TabiBERT & TrRTE & All-linear LoRA & 1 & -18.86 & 1.85 \\
+TabiBERT & TrRTE & Top-third LoRA & 0 & -9.17 & -9.17 \\
+\bottomrule
+\end{tabular}
+\end{table}

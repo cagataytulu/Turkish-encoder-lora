@@ -1,0 +1,7 @@
+tokenizer,seed,lora_attn_eq,lora_ffn_eq,ffn_minus_attn
+keep accents (pilot setting),0,87.096,88.845,1.749
+keep accents (pilot setting),1,79.969,89.455,9.487
+keep accents (pilot setting),2,84.881,86.716,1.835
+strip accents (default),0,86.051,86.408,0.357
+strip accents (default),1,86.412,88.322,1.91
+strip accents (default),2,87.484,88.335,0.851

@@ -1,0 +1,12 @@
+\begin{table}
+\caption{News, k = 10, 3 seeds: the dead vocabulary inflates the FFN-attention gap.}
+\label{tab:T6b_placement_inflation}
+\begin{tabular}{lrrr}
+\toprule
+Tokenizer & Attention LoRA & FFN LoRA & FFN - attention \\
+\midrule
+keep accents (pilot setting) & 83.98 & 88.34 & 4.36 \\
+strip accents (default) & 86.65 & 87.69 & 1.04 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,8 @@
+,lexicality_index,BERTurk_delta,TabiBERT_delta
+news,0.887,0.276,0.123
+sst2,0.541,0.941,1.652
+reviews,0.412,0.097,-0.66
+rte,0.221,-2.5,0.938
+mrpc,0.124,-0.413,-1.484
+qnli,0.047,-0.653,-2.291
+cola,-0.389,-1.861,0.915

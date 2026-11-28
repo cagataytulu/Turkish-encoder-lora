@@ -1,0 +1,17 @@
+\begin{table}
+\caption{Tasks, split sizes and lexicality index (unigram TF-IDF + logistic regression).}
+\label{tab:T1_tasks}
+\begin{tabular}{llrrrrrrr}
+\toprule
+Task & Input & Classes & Train & Dev & Test & MaxLen & BoW\_F1 & Lexicality \\
+\midrule
+News & single & 7 & 3266 & 363 & 908 & 256 & 90.29 & 0.89 \\
+TrSST-2 & single & 2 & 60338 & 8905 & 8934 & 256 & 77.03 & 0.54 \\
+TrCoLA & single & 2 & 7887 & 1000 & 1000 & 64 & 30.57 & -0.39 \\
+TrRTE & pair & 2 & 3756 & 1000 & 1000 & 128 & 61.04 & 0.22 \\
+TrMRPC & pair & 2 & 3182 & 1000 & 1000 & 128 & 56.18 & 0.12 \\
+TrQNLI & pair & 2 & 119949 & 10000 & 10000 & 128 & 52.34 & 0.05 \\
+MusteriYorumlari & single & 5 & 73920 & 15000 & 15000 & 64 & 52.93 & 0.41 \\
+\bottomrule
+\end{tabular}
+\end{table}

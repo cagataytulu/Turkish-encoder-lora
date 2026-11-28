@@ -1,0 +1,15 @@
+# large or regenerable files
+models/
+predictions/
+*.npy
+*.safetensors
+*.bin
+data/cache/
+data/TurkishNewsDataset.csv
+results_backup_before_fix.csv
+
+# system / editor
+.ipynb_checkpoints/
+__pycache__/
+Thumbs.db
+desktop.ini

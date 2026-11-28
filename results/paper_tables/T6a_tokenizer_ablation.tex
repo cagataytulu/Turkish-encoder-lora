@@ -1,0 +1,14 @@
+\begin{table}
+\caption{News task, full training folds (5-fold CV): accents kept vs stripped (BERTurk-uncased).}
+\label{tab:T6a_tokenizer_ablation}
+\begin{tabular}{llrr}
+\toprule
+Configuration & Tokenizer & Macro-F1 & SD \\
+\midrule
+Full FT & keep\_accents & 91.71 & 0.84 \\
+Full FT & strip\_accents & 92.61 & 0.68 \\
+LoRA q,v r=8 & keep\_accents & 91.57 & 0.32 \\
+LoRA q,v r=8 & strip\_accents & 92.76 & 0.25 \\
+\bottomrule
+\end{tabular}
+\end{table}
