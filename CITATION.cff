@@ -8,7 +8,9 @@ authors:
     orcid: "https://orcid.org/0000-0002-4462-3707"
     email: "ctulu@atu.edu.tr"
 version: "1.0.0"
-date-released: "2026-11-28"
+doi: "10.5281/zenodo.24676935"
+date-released: "2026-11-30"
+repository-code: "https://github.com/cagataytulu/Turkish-encoder-lora"
 license: MIT
 keywords:
   - LoRA

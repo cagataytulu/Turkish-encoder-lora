@@ -1,17 +1,23 @@
 # When Does LoRA Pay Off? Data Regime, Gradient Depth, and Placement in Fine-Tuning Turkish Encoders
 
+[![DOI](https://zenodo.org/badge/github/1475915083.svg)](https://doi.org/10.5281/zenodo.24676934)
+
 Code, configurations and results for the paper
 
 > Ç. N. Tülü, "When Does LoRA Pay Off? Data Regime, Gradient Depth, and Placement in Fine-Tuning Turkish Encoders," *manuscript under review*, 2026.
 
-We compare full fine-tuning with four LoRA placements at a matched parameter budget (attention, FFN, all linear layers, top third of layers) on two Turkish encoders — **BERTurk-uncased** (BERT-base) and **TabiBERT** (ModernBERT-base) — across seven Turkish classification tasks and eight data regimes (10 to 250 examples per class, plus full data). In total ≈1,020 training runs, evaluated with paired bootstrap, Holm correction, TOST equivalence tests and one pre-registered hypothesis test.
+We compare full fine-tuning with four LoRA placements at a matched parameter budget (attention, FFN, all linear layers, top third of layers) on two Turkish encoders — **BERTurk-uncased** (BERT-base) and **TabiBERT** (ModernBERT-base) — across seven Turkish classification tasks and eight data regimes (10 to 250 examples per class, plus full data). In total 1,022 training runs, evaluated with paired bootstrap, Holm correction, TOST equivalence tests and one pre-registered hypothesis test.
 
 Main findings:
 
 - In low-data regimes LoRA is almost never worse than full fine-tuning and often significantly better. With full data it is at least as good when tuned correctly; on BERTurk it is equivalent within ±1 pp on lexical tasks.
-- Training time and memory are governed by **gradient depth**, not by the number of trainable parameters. All-linear LoRA is 16–29% *slower* than full fine-tuning; the same budget restricted to the top third of layers is 35–40% faster and uses ≈60% less memory.
+- Training time and memory are governed by **gradient depth**, not by the number of trainable parameters. All-linear LoRA is 16–29% *slower* than full fine-tuning; the same budget restricted to the top third of layers is 34–38% faster and uses ≈60% less memory.
 - Attention-vs-FFN placement effects are small and do not transfer across architectures.
 - About 27% of the BERTurk-uncased vocabulary was never seen in pre-training; the wrong tokenizer setting costs ≈1 pp and can inflate a placement effect up to 4×.
+
+## Citation
+
+The code and results of release v1.0.0, which correspond to the article, are archived at https://doi.org/10.5281/zenodo.24676935. The DOI 10.5281/zenodo.24676934 always resolves to the latest release.
 
 ## Repository structure
 
